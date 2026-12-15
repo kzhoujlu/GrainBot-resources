@@ -213,6 +213,20 @@
           "sha256": "d5e97435fa163a076cb3df428290f3f297e2821122c726da019c0bf0308a2ee2"
         }
       ]
+    },
+    {
+      "model_id": "lfp-microsam-v2-gran",
+      "handler": "recipe",
+      "backend_id": "lfp-microsam-v2-gran",
+      "version": "2026.12.15.resources7",
+      "requires_application": "2026.10.15.post11",
+      "origin": "self_developed",
+      "weight": {
+        "url": "https://github.com/kzhoujlu/GrainBot-resources/releases/download/2026.12.15.resources7/lfp_microsam_v2_gran_fp16.pth",
+        "path": "lfp-microsam-v2-gran/lfp_microsam_v2_gran_fp16.pth",
+        "sha256": "629509c9fee6c0ded4856c2472473817f5fff26eaa9c5715431ca7fbfe421692",
+        "bytes": 179129243
+      }
     }
   ]
 }
